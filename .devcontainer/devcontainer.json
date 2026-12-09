@@ -6,7 +6,9 @@
       "version": "lts"
     },
     "ghcr.io/devcontainers/features/python:1": {
-      "version": "3.13"
+      "version": "3.13",
+      // Skip optional tools: pipx bootstrap fails writing its shared pip path.
+      "installTools": false
     }
   },
   "customizations": {
